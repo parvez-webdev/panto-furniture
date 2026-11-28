@@ -166,15 +166,17 @@ header #navUl a{
     background: #dddada; 
     border-radius: 42px; 
 }
-.tabs li { 
-    padding: 10px 24px; 
-    border-radius: 42px; 
-    cursor: pointer; 
-    color: #18191b; 
+.tabs .nav-link {
+    padding: 10px 24px;
+    border-radius: 42px;
+    cursor: pointer;
+    color: #18191b;
+    text-decoration: none;
 }
-.tabs li.active { 
-    background: #fff; 
-    color: #3b4a5a; 
+
+.tabs .nav-link.active {
+    background: #fff;
+    color: #3b4a5a;
 }
 
 .product-card img { 
@@ -260,10 +262,10 @@ header #navUl a{
     transform: scale(1.1);
 }
 
-.tabs li {
+.tabs .nav-link{
     transition: background 0.3s ease, color 0.3s ease;
 }
-.tabs li:hover:not(.active) {
+.tabs .nav-link:hover:not(.active) {
     color: #3b4a5a;
     background: #fff;
 }
