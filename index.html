@@ -9,14 +9,17 @@
     <link rel="stylesheet" href="./assets/css/responsive.css">
     <title>Panto-Furniture</title>
 </head>
+
 <body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
     <header>
         <!-- *============================Navbar start =============================== -->
         <nav class="navbar navbar-expand-lg" id="Navbar">
             <div class="container">
                 <a class="navbar-brand" href="#"><img src="./assets/images/Panto.png" alt="Panto"></a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
-                    aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navUl"
+                    aria-controls="navUl" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="navUl">
@@ -29,17 +32,13 @@
                             <ul class="dropdown-menu">
                                 <li><a class="dropdown-item" href="#">Action</a></li>
                                 <li><a class="dropdown-item" href="#">Another action</a></li>
-                                <li>
-                                    <hr class="dropdown-divider">
-                                </li>
-                                <li><a class="dropdown-item" href="#">Something else here</a></li>
                             </ul>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="#">Shop</a>
                         </li>
                         <li class="nav-item">
-                            <!-- <a class="nav-link" href="#">About Us</a>3------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ -->
+                             <a class="nav-link" href="#">About Us</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="#">Contact</a>
@@ -334,7 +333,7 @@
                     <a href="#" class="view-all">View All <span>&rarr;</span></a>
                 </div>
             </div>
-        </section>
+        </section> 
         <!-- *============================ Best Selling End ================================= -->
         <!-- *=========================== Experience Start ================================= -->
         <section class="experience">
@@ -477,7 +476,10 @@
         </footer>
         <!-- *=========================== Footer End ================================= -->
     </main>
-    <script src="./assets/js/bootstrap.bundle.min.js"></script>
+    <script src="./assets/js/bootstrap.bundle.min.js"></script> 
+    <script src="./assets/js/gsap.min.js"></script>
+    <script src="./assets/js/ScrollTrigger.min.js"></script>
+    <script src="./assets/js/animation.js"></script>
     <script src="./assets/js/app.js"></script>
 </body>
 </html>
